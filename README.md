@@ -29,7 +29,6 @@ I'm interested in technology, software development, and the process of turning i
 
 <div align="center">
 
-<!-- Replace YOUR_GITHUB_USERNAME with your GitHub username to activate these cards. -->
 <a href="https://github.com/AndrijaBascarevic">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AndrijaBascarevic&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
 </a>
