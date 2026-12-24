@@ -8,8 +8,6 @@
 
 *Curious mind. Creative problem-solver. Always learning.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/)
-
 </div>
 
 ---
